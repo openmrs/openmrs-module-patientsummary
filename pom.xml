@@ -11,8 +11,8 @@
 	<url>https://wiki.openmrs.org/display/docs/Patient+Summary+Module</url>
 	
 	<scm>
-		<connection>scm:git:https://github.com/openmrs/openmrs-module-patientsummary/</connection>
-		<developerConnection>scm:git:https://github.com/openmrs/openmrs-module-patientsummary/</developerConnection>
+		<connection>scm:git:git@github.com:openmrs/openmrs-module-patientsummary.git</connection>
+		<developerConnection>scm:git:git@github.com:openmrs/openmrs-module-patientsummary.git</developerConnection>
 		<url>https://github.com/openmrs/openmrs-module-patientsummary/</url>
 	  <tag>HEAD</tag>
   </scm>
