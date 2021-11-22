@@ -4,7 +4,7 @@
 
 	<groupId>org.openmrs.module</groupId>
 	<artifactId>patientsummary</artifactId>
-	<version>2.2-SNAPSHOT</version>
+	<version>2.2.0</version>
 	<packaging>pom</packaging>
 	<name>Patient Summary Module</name>
 	<description>Enables users to create customizable patient summaries</description>
@@ -14,7 +14,7 @@
 		<connection>scm:git:git@github.com:openmrs/openmrs-module-patientsummary.git</connection>
 		<developerConnection>scm:git:git@github.com:openmrs/openmrs-module-patientsummary.git</developerConnection>
 		<url>https://github.com/openmrs/openmrs-module-patientsummary/</url>
-	  <tag>HEAD</tag>
+	  <tag>2.2.0</tag>
   </scm>
 	
 	<distributionManagement>
